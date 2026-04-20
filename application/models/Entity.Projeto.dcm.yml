@@ -1,0 +1,14 @@
+Entity\Projeto:
+  type: entity
+  table: projeto
+  id:
+    id:
+      type: bigint
+      generator:
+        strategy: IDENTITY
+  fields:
+    descricao:
+      type: string
+      length: 255
+      nullable: true
+

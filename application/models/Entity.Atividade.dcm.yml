@@ -1,0 +1,26 @@
+Entity\Atividade:
+  type: entity
+  table: atividade
+  id:
+    id:
+      type: bigint
+      generator:
+        strategy: IDENTITY
+  fields:
+    dataCadastro:
+      type: datetime
+      nullable: true
+      column: dataCadastro
+    descricao:
+      type: string
+      length: 255
+      nullable: true
+      column: descricao
+  manyToOne:
+    idProjeto:
+      targetEntity: Entity\Projeto
+      joinColumn:
+        name: idProjeto
+        referencedColumnName: id
+        nullable: true
+
